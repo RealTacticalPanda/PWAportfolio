@@ -1,7 +1,7 @@
 [
   {
-    "name": "Student Management System",
-    "desc": "Desktop CRUD application built with Java and JDBC to manage students, classes, and reports.",
+    "name": "Coming Soon",
+    "desc": "Coming Soon",
     "image": "bootstraptemplate",
     "category": "java",
     "links": {
@@ -10,8 +10,8 @@
     }
   },
   {
-    "name": "Spring Boot REST API",
-    "desc": "Java Spring Boot backend with authentication, validation, and MySQL integration for task tracking.",
+    "name": "Coming Soon",
+    "desc": "Coming Soon",
     "image": "composey",
     "category": "java",
     "links": {
@@ -20,8 +20,8 @@
     }
   },
   {
-    "name": "Data Analysis Dashboard",
-    "desc": "Python project using Pandas and Matplotlib to analyze CSV datasets and generate visual insights.",
+    "name": "Coming Soon",
+    "desc": "Coming Soon",
     "image": "foodicious",
     "category": "python",
     "links": {
@@ -30,8 +30,8 @@
     }
   },
   {
-    "name": "Flask Portfolio API",
-    "desc": "Python Flask API that serves portfolio project data with filtering and pagination endpoints.",
+    "name": "Coming Soon",
+    "desc": "Coming Soon",
     "image": "oldsites",
     "category": "python",
     "links": {
@@ -40,8 +40,8 @@
     }
   },
   {
-    "name": "Inventory Console App",
-    "desc": "C++ command-line application with object-oriented design for managing inventory stock and sales.",
+    "name": "Coming Soon",
+    "desc": "Coming Soon",
     "image": "linklist",
     "category": "cpp",
     "links": {
@@ -50,8 +50,8 @@
     }
   },
   {
-    "name": "Pathfinding Visualizer",
-    "desc": "C++ project implementing BFS and Dijkstra algorithms to visualize shortest-path traversal.",
+    "name": "Coming Soon",
+    "desc": "Coming Soon",
     "image": "resistercolor",
     "category": "cpp",
     "links": {
